@@ -2,6 +2,9 @@
 1. Host on Heroku
 
 2. User/Demo user: register and login with validations.
+* Users can sign in, sign up, and log out
+* Users can use a demo login to try out the app
+* Certain features are inaccessible unless someone is logged in.
 
 3. User Profile
 
