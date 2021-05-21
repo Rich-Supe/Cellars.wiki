@@ -15,12 +15,7 @@
 5. Reviews
 * Full CRUD functionality for writing reviews on wines
 
-6
-. Production Github Repo
-
-
-
-
+6 Production Github Repo
 
 ### Stretch Goals:
-Add a vineyard(forum) page with CRUD on comments
+* Add a vineyard(forum) page with CRUD on comments
