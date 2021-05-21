@@ -19,3 +19,4 @@
 
 ### Stretch Goals:
 * Add a vineyard(forum) page with CRUD on comments
+* Add Wineries and vineyards with google maps api and Reviews of those places
