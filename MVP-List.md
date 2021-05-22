@@ -1,25 +1,25 @@
 
-1. Host on Heroku
+### 1. Host on Heroku
 
-2. User/Demo user: register and login with validations.
+### 2.User/Demo user: register and login with validations.
 * Users can sign in, sign up, and log out
 * Users can use a demo login to try out the app
 * Certain features are inaccessible unless someone is logged in.
 
-3. Wines
+### 3. Wines
 * Users can access a database of wines
 
-4. Cellar
-* Full crud functionality for adding wines to the user's profile page
+### 4. Cellars
+* Users have full crud functionality for wines on the user's profile page
 * Cellar will be displayed on a carousel
 
-5. Search-bar
+### 5. Search-bar
 * Queries the DB to search for wines by region, grape, year, etc.
 
-6. Reviews
+### 6. Reviews
 * Full CRUD functionality for writing reviews on wines
 
-7 Production Github Repository
+### 7. Production Github Repository
 
 ### Stretch Goals:
 * Add a vineyard(forum) page with CRUD on comments
