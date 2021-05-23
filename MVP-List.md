@@ -22,6 +22,8 @@
 ### 7. Production Github Repository
 
 ### Stretch Goals:
+* Add crud to users, to update account info and delete account. Allow users to upload or choose a profile picture. 
+* Add crud to wines, to allow users to add their wines to the database
 * Add a vineyard(forum) page with CRUD on comments
 * Add Wineries and vineyards with google maps api and Reviews of those places
 * Add mobile responsiveness to app
