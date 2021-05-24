@@ -16,7 +16,7 @@
 
 ## Wine API Routes
 #### Wine
-* Method: Get, shows the wine and its corresponding information
+* Method: Get, shows the wine and its corresponding information, including reviews
 #### Reviews (CRUD)
 * Method: Post, creates a review
 * Method: Get, read the review
