@@ -15,8 +15,8 @@
 * Users have full crud functionality for wines on the user's profile page
 * Cellar will be displayed on a carousel for easy browsing
 
-### 5. Search-bar
-* Queries the DB to search for wines by region, grape, year, etc.
+### 5. Responsive Search-bar
+* Queries the DB to search for wines by region, grape, year, and name with live updates on the page by managing/changing the state. 
 
 ### 6. Reviews
 * Full CRUD functionality for writing reviews on wines
