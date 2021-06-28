@@ -24,12 +24,12 @@
 
 ### 7. Journal
 * Users can add journal entries on wines to keep track of what they have tasted
-* Entries will be allow formatting and styling via quillJS, even allowing for image storing.
+* Entries will be allow formatting and styling via quillJS, even allowing for image storing
 * Users have CRUD on entries, with an easy to use interface.
 
 ### Stretch Goals:
-* Add The Vineyard(forum) page with CRUD on comments.
-* Add crud to users, to update account info and delete account. Allow users to upload or choose a profile picture. 
+* Add crud to users, to update account info and delete account. Run AWS with new AWS access Id key
+* Add The Vineyard(forum) page with CRUD on comments
 * Add wineries and vineyards with google maps API
-* Allow reviews of the places listed above.
+* Allow reviews of the places listed above
 * Add mobile responsiveness to app
